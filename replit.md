@@ -1,6 +1,6 @@
-# [Project name]
+# Akiba
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+**Akiba** is a digital ledger for self-help groups (Chamas), promoting transparency and financial growth for communities.
 
 ## Run & Operate
 
